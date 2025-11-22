@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-10">
+        <h2 class="text-center mb-4">Марсианские ландшафты</h2>
+
+        <div id="marsCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#marsCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#marsCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#marsCarousel" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#marsCarousel" data-bs-slide-to="3"></button>
+            </div>
+
+            <div class="carousel-inner rounded">
+                <div class="carousel-item active">
+                    <img src="{{ url_for('static', filename='img/mars1.jpg') }}" class="d-block w-100" alt="Марсианский пейзаж 1" style="height: 500px; object-fit: cover;">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                        <h5>Красные равнины</h5>
+                        <p>Бескрайние просторы марсианской поверхности</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="{{ url_for('static', filename='img/mars2.jpg') }}" class="d-block w-100" alt="Марсианский пейзаж 2" style="height: 500px; object-fit: cover;">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                        <h5>Горы Марса</h5>
+                        <p>Величественные горные хребты Красной планеты</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="{{ url_for('static', filename='img/mars3.jpg') }}" class="d-block w-100" alt="Марсианский пейзаж 3" style="height: 500px; object-fit: cover;">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                        <h5>Каньоны</h5>
+                        <p>Глубокие каньоны и долины Марса</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="{{ url_for('static', filename='img/mars4.jpg') }}" class="d-block w-100" alt="Марсианский пейзаж 4" style="height: 500px; object-fit: cover;">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                        <h5>Полярные шапки</h5>
+                        <p>Ледяные полярные регионы Марса</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#marsCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#marsCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </div>
+</div>
+{% endblock %}

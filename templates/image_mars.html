@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 text-center">
+        <h1 class="page-title">Привет, Марс!</h1>
+        <h2 class="mars-title mt-3">Жди нас, Марс!</h2>
+        <div class="mt-4">
+            <img src="{{ url_for('static', filename='img/mars.jpg') }}" alt="Марс" class="img-fluid rounded shadow">
+            <p class="mt-2 text-muted">Красная планета ждет своих первооткрывателей</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

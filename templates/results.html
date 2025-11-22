@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 text-center">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h3>Результаты отбора</h3>
+            </div>
+            <div class="card-body">
+                <h4 class="card-title">Поздравляем, {{ nickname }}!</h4>
+                <p class="card-text fs-5">Вы успешно прошли <strong>{{ level }}-й этап</strong> отбора</p>
+                <p class="card-text fs-5">Ваш текущий рейтинг: <strong>{{ "%.2f"|format(rating) }}</strong></p>
+                <div class="mt-4">
+                    <div class="progress" style="height: 30px;">
+                        <div class="progress-bar bg-success" role="progressbar"
+                             style="width: {{ (rating / 10 * 100)|int }}%"
+                             aria-valuenow="{{ rating }}" aria-valuemin="0" aria-valuemax="10">
+                            {{ "%.1f"|format(rating) }}/10
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
